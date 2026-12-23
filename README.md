@@ -33,8 +33,8 @@ I am a **cybersecurity student** and I am working toward a **SOC Analyst** role.
 **Completed**
 - CCNA 200-301 course and Mega Lab (Jeremy's IT Lab)
 - CompTIA Security+ SY0-701 course (Professor Messer)
-- Linux essentials series (HackerSploit)
-- Windows fundamentals (NetworkChuck)
+- Linux essentials series
+- Windows fundamentals 
 
 **In progress**
 - TryHackMe SOC Level 1 path (SAL 1 preparation)
